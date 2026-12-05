@@ -1,0 +1,2 @@
+# amalOS
+Isalamc Zakir apk
